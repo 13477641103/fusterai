@@ -1,6 +1,12 @@
 {
   "name": "FusterAI",
 
+  "features": {
+    "ghcr.io/devcontainers/features/sshd:1": {
+      "version": "latest"
+    }
+  },
+
   // Reuse the same docker-compose stack used for local development.
   "dockerComposeFile": ["../docker-compose.yml"],
   "service": "laravel.test",
